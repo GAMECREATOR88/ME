@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#070b13">
+  <title>MEGA ENGINE 88 — by Adam Farchi</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="game"></div>
+  <div id="hud" class="hidden">
+    <div class="hud-top">
+      <div class="brand">MEGA <b>88</b></div>
+      <div class="stats"><span id="clock">08:00</span><span id="weather">CLEAR</span><span id="mode">ON FOOT</span></div>
+      <button id="pauseBtn" class="glass small">Ⅱ</button>
+    </div>
+    <div id="toast"></div>
+    <div class="controls">
+      <div id="joystick" class="joystick"><div id="stick"></div></div>
+      <div class="right-controls">
+        <button id="interactBtn" class="glass action">ENTER<br><small>VEHICLE</small></button>
+        <button id="jumpBtn" class="glass action">JUMP</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="menu" class="screen">
+    <div class="menu-glow"></div>
+    <div class="menu-content">
+      <div class="eyebrow">OPEN WORLD EXPERIENCE</div>
+      <h1>MEGA ENGINE <span>88</span></h1>
+      <p class="byline">A world built to explore</p>
+      <div class="menu-rule"></div>
+      <p class="description">Explore a living city. Walk the streets, discover the skyline, and take a drive.</p>
+      <button id="startBtn" class="primary">START EXPLORING <span>→</span></button>
+      <div class="menu-foot">MEGA ENGINE 88 <i>•</i> BY ADAM FARCHI</div>
+    </div>
+    <div class="menu-version">WEB BUILD 0.1</div>
+  </section>
+
+  <section id="pause" class="screen hidden">
+    <div class="pause-card">
+      <div class="eyebrow">SESSION PAUSED</div>
+      <h2>Take a moment.</h2>
+      <button id="resumeBtn" class="primary">RESUME</button>
+      <button id="restartBtn" class="secondary">RESTART WORLD</button>
+      <p class="hint">Tip: walk up to a parked car and tap ENTER VEHICLE.</p>
+    </div>
+  </section>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
